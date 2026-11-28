@@ -17,9 +17,9 @@ The network provides segmented connectivity, centralized network services, Inter
 
 ### Layer 2 Switching
 - VLANs and 802.1Q trunking
-- VTP
+- VTP(check config not screenshots)
 - LACP EtherChannel
-- Rapid PVST+
+- Rapid PVST+(dsw1 is root of all vlans)
 - Port Security
 - PortFast
 - BPDU Guard
@@ -38,7 +38,7 @@ The network provides segmented connectivity, centralized network services, Inter
 ### Network Security
 - Departmental ACLs
 - Guest network isolation
-- SSH version 2
+- SSH version 2(only IT pc is allowed)
 - Restricted infrastructure management access
 
 ## 3. Network Architecture
